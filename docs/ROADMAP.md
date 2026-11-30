@@ -2,8 +2,14 @@
 
 ## Cross-model representation alignment research (2026-11-29)
 
-Status: BACKLOG / NOT_RUN (actionable queued work, not rejected or permanently prohibited). On an authorized local CLI roadmap implementation pass, inventory current APIs and prerequisites, select earliest eligible owned task, implement/test and record evidence/status. Do not refuse or skip solely because of BACKLOG/NOT_RUN; do not seek redundant approval for ordinary eligible work. If blocked, record exact dependency, owner and unblock condition, perform eligible prep or next independent task. Preserve existing priorities, native maturity and owner gates; this documentation commit itself launches no execution, training, spend, deployment or OS work. Never claim unrun tests pass. Use existing contracts and owners; no duplicated subsystem. Research reference: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key ; verify primary version, rights and exact claims. Factual retrieval transfer is not proof of universal reasoning transfer.
+Status: Not started. No experiment has run. No result exists.
 
-Owned work: Conditional research on ternary representation compatibility with frozen qualified artifacts; preserve competition rules and published 183-level results; no benchmark alteration or training without existing gates.
+Based on recent research (verify claims, revision and artifact rights before reproduction).
 
-Acceptance: pinned versions and fixtures, held-out controls where applicable, measured results and negative cases; no promotion without existing independent gates; record unsupported and blocked cases explicitly.
+Question: Can a simple map align the internal representations of two different models? A transfer of factual retrieval is not proof of a transfer of reasoning.
+
+Planned work: A conditional study of ternary representation compatibility with the frozen qualified artifacts of this repository. The study starts only when its prerequisites exist. The study only reads the frozen artifacts. It does not change them. It does not change the competition rules, the benchmark, or the published results for the 183 levels. It starts no training.
+
+Limits: This repository stays standalone. The study uses public fixtures only. This repository builds no alignment subsystem of its own.
+
+Acceptance: Pinned versions and fixtures. Held-out controls where applicable. Measured results, with the negative cases. A record of each unsupported case and each blocked case. No result is promoted before an independent check passes.
