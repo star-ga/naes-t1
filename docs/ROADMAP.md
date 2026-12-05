@@ -80,3 +80,12 @@ Acceptance: Both paths accept and refuse the same files of one fixture set. The 
 Status: BACKLOG / NOT_RUN. Extend existing ownership and interfaces; all eligible new implementation and tests Pure MIND. Existing security and release gates prevail. No production migration authorized.
 
 Standalone evidence consumer only: preserve all frozen model, fixture, published SHA-256 digests, competition results and qualified binaries. Evaluate a separately versioned optional authenticated artifact manifest and future renewal links using qualified native verification; do not rewrite published identities or change scores. Test altered fixtures, unknown profile and legacy verification; no new training or product dependency.
+
+
+## Machine-native program synthesis and verified evolution (2026-12-05)
+
+Status: proposed / NOT_RUN. Research intake; no implementation or release claim.
+
+Research-only feasibility of native constrained IR/operation proposal output and typed learned functions, only if compatible with current model architecture and release gates. Compare source text vs typed output at matched budget on synthetic heldout tasks; measure correctness, invalid admission, tokens/latency, abstention and replay on qualified targets. Frozen weight digest, symbolic checking and algorithmic fallback mandatory; no training or architecture migration authorized.
+
+Worker: inspect HEAD, reconcile existing work, record ADOPT / MERGE / DEFER / REJECT with rationale and prerequisites; preserve active priorities and existing approval gates. Eligible native work Pure MIND; independently verify before promotion. No training, spend, deployment or publication authorized.
