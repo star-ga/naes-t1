@@ -107,3 +107,11 @@ Status: BACKLOG / NOT_RUN. Reference: https://arxiv.org/abs/2612.06276 ; https:/
 Optional native model feasibility only after current architecture/release gates: evaluate causal selective exact retention plus bounded recurrent state if compatible, deterministic tie and mask behavior, dynamic quota and source-backed recovery where permitted. Compare current baseline and fixed/adaptive routing at matched quality/resources on synthetic long-context recall, interference and heldout tasks; no assumed Ark transfer, architecture migration or training authorized.
 
 Worker: inspect HEAD, reconcile existing work, record ADOPT / MERGE / DEFER / REJECT with evidence and prerequisites; existing priorities and compiler/security/release gates prevail. Eligible native work Pure MIND; independent oracle and test/debug/verification before promotion. NOT_RUN alone is not a blocker for eligible authorized work. No training, spend, deployment or publication authorized.
+
+## DRFC — Dendritic Resonance Field Computing (2026-12-05)
+
+Status: BACKLOG / NOT_RUN. Source: https://doi.org/10.1038/s41467-026-77929-8 ; reference https://github.com/BICLab/Dendritic-Foundation-Model/tree/ff6d6a3feac0eafd3fb26441087c2e7db6724d8f . Audit rights, scope and dependencies; independent Pure-MIND work only.
+
+Optional native model feasibility after existing causal/model gates: compare fixed block, selectively updated and hybrid recurrent compartments at equal parameters/data/compute; no RFN equivalence or automatic architecture migration. Small reference first, then held-out quality, recall, drift and long-context scale gates; no training authorized.
+
+Worker: inspect HEAD and existing contracts; ADOPT/MERGE/DEFER/REJECT with evidence and prerequisites, freeze fixtures, independently verify eligible authorized work, test/debug and commit. Existing priorities, compiler, security, architecture and release gates prevail. No training, spend, deployment or publication authorized; no claimed upstream performance transfer.
