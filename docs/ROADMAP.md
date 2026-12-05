@@ -98,3 +98,12 @@ Status: PROPOSED / NOT_RUN. Reference: https://arxiv.org/abs/2612.04473 ; https:
 Investigate native model epistemic-head feasibility only if current architecture supports it; start synthetic continuous tabular prediction and distinguish latent-function credible interval from observation interval. Test joint vs marginal scores, OOD/noise shift, calibration and deterministic qualified replay versus independent oracle and matched-budget ensemble. No training/checkpoint import or architecture change authorized.
 
 Worker: inspect HEAD, reconcile overlapping contracts, record ADOPT / MERGE / DEFER / REJECT with evidence and prerequisites; preserve existing priorities and compiler/security/release gates. Eligible native work Pure MIND; independently verify, test/debug and commit eligible authorized work only. No new training, spending, deployment or publication authorized.
+
+
+## Adaptive memory routing — Ark research extension (2026-12-05)
+
+Status: BACKLOG / NOT_RUN. Reference: https://arxiv.org/abs/2612.06276 ; https://github.com/goombalab/ark . Pin upstream revision and artifact rights before reuse; reported results are not native results.
+
+Optional native model feasibility only after current architecture/release gates: evaluate causal selective exact retention plus bounded recurrent state if compatible, deterministic tie and mask behavior, dynamic quota and source-backed recovery where permitted. Compare current baseline and fixed/adaptive routing at matched quality/resources on synthetic long-context recall, interference and heldout tasks; no assumed Ark transfer, architecture migration or training authorized.
+
+Worker: inspect HEAD, reconcile existing work, record ADOPT / MERGE / DEFER / REJECT with evidence and prerequisites; existing priorities and compiler/security/release gates prevail. Eligible native work Pure MIND; independent oracle and test/debug/verification before promotion. NOT_RUN alone is not a blocker for eligible authorized work. No training, spend, deployment or publication authorized.
