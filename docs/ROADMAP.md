@@ -73,3 +73,10 @@ Based on recent research. It follows the entry "Verified in-place image load (20
 Owned work: A later parity pilot. The weight loader and the fixture reader run beside the standard image check. The weight file in both forms and the fixture file keep their bytes, magic and version. The hand loader stays the reference. If a schema cannot describe a layout, the hand loader stays for that layout. It then takes only the shared refusal classes and the shared cursor.
 
 Acceptance: Both paths accept and refuse the same files of one fixture set. The set covers each refusal class of the loader: read error, header, shape, size and value. The weight file keeps its published SHA-256. The mutants of the check die in the tests.
+
+
+## Cryptographic agility and evidence continuity (2026-12-05)
+
+Status: BACKLOG / NOT_RUN. Extend existing ownership and interfaces; all eligible new implementation and tests Pure MIND. Existing security and release gates prevail. No production migration authorized.
+
+Standalone evidence consumer only: preserve all frozen model, fixture, published SHA-256 digests, competition results and qualified binaries. Evaluate a separately versioned optional authenticated artifact manifest and future renewal links using qualified native verification; do not rewrite published identities or change scores. Test altered fixtures, unknown profile and legacy verification; no new training or product dependency.
