@@ -66,3 +66,9 @@ Status: BACKLOG / NOT_RUN; planned under existing priorities and owner gates. In
 Extend existing device run records only after shared compiler/runtime gates: evaluate ternary operator lowering, persistent buffers, bounded dispatch and explicit CPU fallback using identical published model and held-fixed decision fixtures. Report memory, throughput and energy separately from decision parity; no changes to published model, binaries, results or digests; no new backend owner.
 
 Acceptance: pinned artifacts and independent CPU oracle, differential and negative tests, actual-device qualification where required, declared substrate tier, reproducible evidence and matched benchmarks; unsupported/NOT_RUN is not PASS. Documentation only; no hardware access, procurement or deployment initiated.
+
+## Accelerator execution qualification (2026-12-06)
+
+Status: BACKLOG / NOT_RUN. Research qualified execution portability for existing model workloads with fixed model/configuration and exact or declared numerical contract; do not modify published artifacts or claimed metrics.
+
+Acceptance: merge overlap with existing contracts; independent reference, negative controls, distinct offline/emulated/physical results, pinned configuration and reproducible output. Fail closed on unsupported capabilities or unsafe conditions. Pure MIND where supported, explicit platform/compiler blockers. No implementation, hardware access, spend or deployment authorized by this entry.
