@@ -57,26 +57,3 @@ Based on recent research. It follows the entry "Verified in-place image load (20
 Owned work: A later parity pilot. The weight loader and the fixture reader run beside the standard image check. The weight file in both forms and the fixture file keep their bytes, magic and version. The hand loader stays the reference. If a schema cannot describe a layout, the hand loader stays for that layout. It then takes only the shared refusal classes and the shared cursor.
 
 Acceptance: Both paths accept and refuse the same files of one fixture set. The set covers each refusal class of the loader: read error, header, shape, size and value. The weight file keeps its published SHA-256. The mutants of the check die in the tests.
-
-
-## Qualified native heterogeneous execution (2026-12-06)
-
-Status: BACKLOG / NOT_RUN; planned under existing priorities and owner gates. Inventory and reuse current contracts before implementation. Pure MIND wherever supported; explicit minimal bootstrap boundary.
-
-Extend existing device run records only after shared compiler/runtime gates: evaluate ternary operator lowering, persistent buffers, bounded dispatch and explicit CPU fallback using identical published model and held-fixed decision fixtures. Report memory, throughput and energy separately from decision parity; no changes to published model, binaries, results or digests; no new backend owner.
-
-Acceptance: pinned artifacts and independent CPU oracle, differential and negative tests, actual-device qualification where required, declared substrate tier, reproducible evidence and matched benchmarks; unsupported/NOT_RUN is not PASS. Documentation only; no hardware access, procurement or deployment initiated.
-
-## Accelerator execution qualification (2026-12-06)
-
-Status: BACKLOG / NOT_RUN. Research qualified execution portability for existing model workloads with fixed model/configuration and exact or declared numerical contract; do not modify published artifacts or claimed metrics.
-
-Acceptance: merge overlap with existing contracts; independent reference, negative controls, distinct offline/emulated/physical results, pinned configuration and reproducible output. Fail closed on unsupported capabilities or unsafe conditions. Pure MIND where supported, explicit platform/compiler blockers. No implementation, hardware access, spend or deployment authorized by this entry.
-
-## CCTG — Computational Complexity and Tensor Geometry (research review, 2026-12-08)
-
-Status: BACKLOG / NOT_RUN. Existing acceptance, priority and stop gates prevail.
-
-- [ ] Future research only: qualify shape-specific and structured inference kernels against pinned public fixtures, model-quality and deterministic output constraints; do not alter released results, digests, model files or binaries.
-- [ ] Review the [9/4 upper bound](https://github.com/openai/math/tree/main/preprints/Matrix-Multiplication-Nine-Fourths-October-2-2026), [claimed matching lower bound](https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026) and [polynomial packing](https://arxiv.org/abs/2610.28627). Pin source revisions; independently check relevant claims.
-- [ ] Gate adoption on correctness, declared arithmetic model, resource costs, numerical stability where applicable and reproducible evidence. The claimed bound is for exact dense square formal arithmetic circuits, not wall time or all workloads. Retain baselines and reject regressions; no implementation, spend or deployment authorized by this entry.
