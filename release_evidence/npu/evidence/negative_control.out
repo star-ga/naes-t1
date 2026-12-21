@@ -1,0 +1,5 @@
+2026-12-19T19:09:37Z
+{"result":{"type":"string","value":"{\"devsw\":[[\"cpu\",false,\"CPU\"],[\"gpu\",false,\"GPU\"],[\"npu\",true,\"NPU\"],[\"all\",false,\"All at once\"]],\"npu\":\"0 answers\",\"lines\":[\"Every device gives the same bits, checked against the final run and sealed with SHA-256.\",\"NPU lane\",\"Unavailable\",\"NPU\",\"WebNN runs on the NPU on Windows 11 24H2 or newer, with the flag on. Windows 10 and older Windows 11 have no NPU path.\",\"Drawing and hashing are display and check work, not the model.\",\"NPU\",\"NPU\",\"refused\",\"NPU lane\",\"build sha256 does not match the manifest\",\"NPU\",\"Refused\",\"Share\",\"NPU 0%\",\"Hashed\",\"NPU\",\"SHA-256 fingerprint\",\"Computed in this tab: . Reference run, decision_stream_sha256: 4d2d98f711a1209eace8f3841952e39d4d75870d48079c3175b361bba9746396.\"]}"}}
+2026-12-19T19:12:08Z
+
+[exited with code 0]
