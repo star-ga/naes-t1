@@ -21,13 +21,13 @@
 ![Headline results](figures/fig1_headline.png)
 
 
-**[Scorecard](https://arcprize.org/scorecards/46dc8e53-0718-4182-84a9-88ffe31e282e) on the ARC Prize platform: 100.00%, 183/183 levels, 25/25 games, 5,499 actions** (live Competition Mode run through the ARC Prize API on the public demo set, tags STARGA, MIND, NAES-T1, agent). Measured by STARGA, not yet verified by ARC Prize.
+**[Scorecard](https://arcprize.org/scorecards/46dc8e53-0718-4182-84a9-88ffe31e282e) on the ARC Prize platform: 100.00%, 183/183 levels, 25/25 games, 5,499 actions** (live Competition Mode run through the ARC Prize API on the public demo set, tags STARGA, MIND, NAES-T1, agent). Measured by STARGA. Submitted to ARC Prize, review pending.
 
 NAES-T1 is a small policy network by [STARGA, Inc.](https://star.ga) It looks at the rendered 64 x 64 game frame and returns the next move: one pass per move, closed loop, frame in, move out. Every weight is -1, 0 or +1 times one scale per channel, so a move needs almost no multiplies, and the whole model is a 329 KB file. Inference is written in [MIND](https://mindlang.dev), our deterministic systems language and compiler: the same input gives the same move on every machine.
 
 ## Results: the 25 public ARC-AGI-3 demo games
 
-Public demo set: 100.00%, 183 of 183 levels, 25 of 25 games and 5,499 actions. Measured by STARGA, not yet verified by ARC Prize. The per-game counts are in the table below. The per-level counts are in data/demo25_levels_mmae.csv. NAES-T1 was trained on the mechanics of these 25 games, so the score is not a result on games with unseen mechanics.
+Public demo set: 100.00%, 183 of 183 levels, 25 of 25 games and 5,499 actions. Measured by STARGA. Submitted to ARC Prize, review pending. The per-game counts are in the table below. The per-level counts are in data/demo25_levels_mmae.csv. NAES-T1 was trained on the mechanics of these 25 games, so the score is not a result on games with unseen mechanics.
 
 - **183 of 183 levels won**, 25 of 25 games complete.
 - **5,499 actions** in total, plus the one opening RESET per game. The human baselines for the same 183 levels add up to **17,135 actions**, so NAES-T1 needs about 3.1 times fewer.

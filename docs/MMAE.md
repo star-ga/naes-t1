@@ -33,7 +33,7 @@ Properties:
 | Meaning of 1.0 | as efficient as the baseline human | provably optimal |
 | Strictness | baselines sit well above the minimum | the hardest possible bar |
 
-On the 25 public demo games, the human baselines add up to 17,135 actions over 183 levels. The floors add up to 5,499 actions. NAES-T1 wins all 183 levels in 5,499 actions, about 3.1 times fewer than the human baselines, and plays exactly the floor on all 183 levels. RHAE caps at 1.15 per level on the ARC platform and at 1.0 on Kaggle, so it cannot see that difference; MMAE can. Measured by STARGA, not yet verified by ARC Prize.
+On the 25 public demo games, the human baselines add up to 17,135 actions over 183 levels. The floors add up to 5,499 actions. NAES-T1 wins all 183 levels in 5,499 actions, about 3.1 times fewer than the human baselines, and plays exactly the floor on all 183 levels. RHAE caps at 1.15 per level on the ARC platform and at 1.0 on Kaggle, so it cannot see that difference; MMAE can. Measured by STARGA. Submitted to ARC Prize, review pending.
 
 ![MMAE vs RHAE](../figures/fig5_mmae_vs_rhae_curves.png)
 
@@ -59,7 +59,7 @@ Empirical proof: a winning route replayed on the game engine, with a proven lowe
 
 ## 6. Results on the 25 public demo games
 
-- Public demo set: 100.00%, 183/183 levels, 25/25 games, 5,499 actions. Measured by STARGA, not yet verified by ARC Prize.
+- Public demo set: 100.00%, 183/183 levels, 25/25 games, 5,499 actions. Measured by STARGA. Submitted to ARC Prize, review pending.
 - 183 of 183 levels won. NAES-T1 was trained on the mechanics of these 25 games, so the score is not a result on games with unseen mechanics.
 - All 183 level floors are proven; 2 of them (wa30 levels 8 and 9) by empirical proof. wa30 level 8: 91 actions, sound lower bound 57. wa30 level 9: 57 actions, sound lower bound 50. For wa30 level 9, a complete check at 56 actions projects to about 10 to 30 CPU core-years. For level 8, a check of every bound up to 90 actions projects to about 300 billion CPU core-years. Both projections extrapolate measured search growth. The projected check at 56 actions for level 9 is about 2e13 to 4e13 search nodes.
 - All 183 levels played exactly at their floor; MMAE 1.000 (plain mean over the 183 levels); 5,499 actions in total.
