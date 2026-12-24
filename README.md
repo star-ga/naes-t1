@@ -16,7 +16,7 @@
 [![ARC Prize scorecard](https://img.shields.io/badge/ARC%20Prize%20scorecard-100%25-brightgreen.svg)](https://arcprize.org/scorecards/46dc8e53-0718-4182-84a9-88ffe31e282e)
 [![Model: Hugging Face](https://img.shields.io/badge/model-Hugging%20Face-yellow.svg)](https://huggingface.co/star-ga/naes-t1)
 [![Live demo](https://img.shields.io/badge/live%20demo-in%20your%20browser-0a7bbb.svg)](https://mindlang.dev/demo/naes-t1/) [![Article](https://img.shields.io/badge/article-star.ga-0a7bbb.svg)](https://star.ga/research/naes-t1) [![Video](https://img.shields.io/badge/video-YouTube-red.svg)](https://youtu.be/gFOnDSJ8E2g)
-[![Kaggle notebook](https://img.shields.io/badge/notebook-Kaggle-20beff.svg)](https://www.kaggle.com/code/cputer/naes-t1-arc-agi-3) ![Paper: arXiv, link added at submission](https://img.shields.io/badge/paper-arXiv%20(soon)-b31b1b.svg)
+[![Kaggle notebook](https://img.shields.io/badge/notebook-Kaggle-20beff.svg)](https://www.kaggle.com/code/cputer/naes-t1-arc-agi-3) [![Paper: DOI 10.5281/zenodo.25586696](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25586696-1682d4.svg)](https://doi.org/10.5281/zenodo.25586696) ![Paper: arXiv, to follow](https://img.shields.io/badge/arXiv-to%20follow-b31b1b.svg)
 
 ![Headline results](figures/fig1_headline.png)
 
